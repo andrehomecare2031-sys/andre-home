@@ -1,0 +1,7 @@
+# 앙드레방문요양센터 홈페이지
+# 미리보기 단계: 대표님 최종 확인 전까지 검색엔진 수집을 막습니다.
+# 공개가 확정되면 이 파일의 "Disallow: /" 줄을 지우세요.
+User-agent: *
+Disallow: /
+
+Sitemap: https://andrehomecare.vercel.app/sitemap.xml
