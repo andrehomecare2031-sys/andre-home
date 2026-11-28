@@ -34,7 +34,7 @@ const row = document.getElementById('row');
 (ROWS[key] || ROWS.m1).forEach(([w, h, hash, label]) => {
   const d = document.createElement('div');
   d.className = 'frame';
-  d.innerHTML = '<h2>' + label + '</h2><iframe src="../index.html?v=4#' + hash + '" width="' + w + '" height="' + h + '"></iframe>';
+  d.innerHTML = '<h2>' + label + '</h2><iframe src="../index.html?v=5#' + hash + '" width="' + w + '" height="' + h + '"></iframe>';
   row.appendChild(d);
 });
 </script>
