@@ -598,6 +598,17 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 }
 
 /* 태블릿 이하에서 표가 넘칠 때만 안내 문구 노출 */
+@media (max-width: 560px) {
+  /* 좁은 화면: 헤더가 겹치지 않도록 브랜드·버튼을 줄임 */
+  .header-inner { min-height: 62px; gap: 8px; }
+  .brand { gap: 8px; }
+  .brand-mark { width: 38px; height: 38px; }
+  .brand-text strong { font-size: 15px; }
+  .brand-text span { display: none; }
+  .btn-header { padding: 10px 13px; font-size: 14.5px; min-height: 44px; }
+  .btn-header svg { width: 15px; height: 15px; }
+}
+
 @media (max-width: 520px) {
   .table-hint { display: block; }
   .cost-table { font-size: 14px; }
