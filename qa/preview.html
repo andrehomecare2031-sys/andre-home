@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>QA — 뷰포트 검수</title>
+<style>
+  body { margin:0; background:#20262B; font-family: system-ui, sans-serif; color:#fff; }
+  h2 { font-size: 15px; margin: 0; padding: 10px 14px; background:#111; }
+  .row { display:flex; gap: 20px; padding: 14px; align-items: flex-start; }
+  .frame { background:#fff; }
+  .mobile { width: 390px; }
+  .desktop { width: 1280px; }
+  iframe { border:0; display:block; }
+</style>
+</head>
+<body>
+  <div class="row">
+    <div class="frame mobile">
+      <h2>모바일 390 — 상단</h2>
+      <iframe src="../index.html#top" width="390" height="780"></iframe>
+    </div>
+    <div class="frame mobile">
+      <h2>모바일 390 — 서비스</h2>
+      <iframe src="../index.html#services" width="390" height="780"></iframe>
+    </div>
+    <div class="frame mobile">
+      <h2>모바일 390 — 비용</h2>
+      <iframe src="../index.html#cost" width="390" height="780"></iframe>
+    </div>
+  </div>
+  <div class="row">
+    <div class="frame mobile">
+      <h2>모바일 390 — 절차</h2>
+      <iframe src="../index.html#process" width="390" height="780"></iframe>
+    </div>
+    <div class="frame mobile">
+      <h2>모바일 390 — FAQ</h2>
+      <iframe src="../index.html#faq" width="390" height="780"></iframe>
+    </div>
+    <div class="frame mobile">
+      <h2>모바일 390 — 오시는 길</h2>
+      <iframe src="../index.html#location" width="390" height="780"></iframe>
+    </div>
+  </div>
+  <div class="rame row" style="display:block">
+    <div class="frame desktop">
+      <h2>데스크톱 1280 — 상단</h2>
+      <iframe src="../index.html#top" width="1280" height="860"></iframe>
+    </div>
+  </div>
+  <div class="row" style="display:block">
+    <div class="frame desktop">
+      <h2>데스크톱 1280 — 서비스·절차</h2>
+      <iframe src="../index.html#services" width="1280" height="860"></iframe>
+    </div>
+  </div>
+  <div class="row" style="display:block">
+    <div class="frame desktop">
+      <h2>데스크톱 1280 — 비용</h2>
+      <iframe src="../index.html#cost" width="1280" height="860"></iframe>
+    </div>
+  </div>
+  <div class="row" style="display:block">
+    <div class="frame desktop">
+      <h2>데스크톱 1280 — 오시는 길</h2>
+      <iframe src="../index.html#location" width="1280" height="860"></iframe>
+    </div>
+  </div>
+</body>
+</html>
