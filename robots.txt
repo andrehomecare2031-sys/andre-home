@@ -4,4 +4,4 @@
 User-agent: *
 Disallow: /
 
-Sitemap: https://andrehomecare.vercel.app/sitemap.xml
+Sitemap: https://andrehomecare2031-sys.github.io/andre-home/sitemap.xml

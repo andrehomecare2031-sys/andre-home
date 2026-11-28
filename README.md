@@ -6,7 +6,7 @@
 - 서비스: 방문요양 · 댁내 2인 1조 방문목욕 · 장기요양등급 신청 도움 · 복지용구 상담
 - 상담 전화: 010-3083-2031 (월~토 09:00~20:00)
 - 요금 기준: 2026년 보건복지부 고시 제2026-189호
-- 라이브: https://andrehomecare.vercel.app/
+- 라이브(미리보기): https://andrehomecare2031-sys.github.io/andre-home/
 
 ## 파일 구성
 
@@ -58,5 +58,15 @@ window.SITE_CONFIG = {
 
 ## 배포
 
-GitHub `andrehomecare2031-sys/andre-home` → Vercel 프로젝트 `andrehomecare` (Hobby, 무료).
-`main` 브랜치에 푸시하면 Vercel이 자동으로 다시 배포합니다.
+- **현재 미리보기**: GitHub Pages — https://andrehomecare2031-sys.github.io/andre-home/
+  (`main` 브랜치 루트를 그대로 올리는 방식. 푸시하면 1분 안에 반영됩니다.)
+- **최종 목표**: Vercel 프로젝트 `andrehomecare` (Hobby, 무료) → https://andrehomecare.vercel.app
+  저장소 import까지 완료했으나, Vercel이 프로젝트 생성 시 본인 확인(sudo mode, `andrehomecare2031@gmail.com`으로 6자리 코드)을 요구해 대표님 확인 후 진행 대기 중.
+
+### 주소를 Vercel로 옮길 때
+`index.html`·`sitemap.xml`·`robots.txt`의 `https://andrehomecare2031-sys.github.io/andre-home` 을
+`https://andrehomecare.vercel.app` 으로 바꾸면 됩니다(아래 명령 한 줄).
+
+```sh
+sed -i 's|https://andrehomecare2031-sys.github.io/andre-home|https://andrehomecare.vercel.app|g' index.html sitemap.xml robots.txt
+```
