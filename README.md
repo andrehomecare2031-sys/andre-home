@@ -6,7 +6,8 @@
 - 서비스: 방문요양 · 댁내 2인 1조 방문목욕 · 장기요양등급 신청 도움 · 복지용구 상담
 - 상담 전화: 010-3083-2031 (월~토 09:00~20:00)
 - 요금 기준: 2026년 보건복지부 고시 제2026-189호
-- 라이브(미리보기): https://andrehomecare2031-sys.github.io/andre-home/
+- 서비스 지역: 안양시 전역(동안구·만안구), 과천·의왕·군포 및 서울 인접 지역
+- **공식 주소(최종)**: https://andrehomecare.vercel.app
 
 ## 파일 구성
 
@@ -45,7 +46,8 @@ window.SITE_CONFIG = {
 
 ### 4) 사진 교체
 `assets/hero-consult.*`(상단 상담 사진), `assets/care-1to1.*`(서비스 섹션 케어 사진)를 같은 이름으로 교체하면 됩니다.
-실제 센터 사진으로 바꿀 때는 서면 초상권 동의를 먼저 받습니다. WebP와 JPG 두 형식을 함께 넣어 주세요.
+현재 두 장은 **AI로 만든 연출 이미지**이며 alt·캡션에 "연출 이미지" 표기가 들어 있습니다. 실제 센터 사진으로 바꿀 때는
+서면 초상권 동의를 먼저 받고, alt·캡션의 "연출 이미지" 문구를 함께 지웁니다. WebP·JPG 두 형식을 함께 넣어 주세요(권장 1536×750 / 1402×870).
 
 ## 지켜야 할 표기 원칙
 
@@ -58,15 +60,9 @@ window.SITE_CONFIG = {
 
 ## 배포
 
-- **현재 미리보기**: GitHub Pages — https://andrehomecare2031-sys.github.io/andre-home/
-  (`main` 브랜치 루트를 그대로 올리는 방식. 푸시하면 1분 안에 반영됩니다.)
-- **최종 목표**: Vercel 프로젝트 `andrehomecare` (Hobby, 무료) → https://andrehomecare.vercel.app
-  저장소 import까지 완료했으나, Vercel이 프로젝트 생성 시 본인 확인(sudo mode, `andrehomecare2031@gmail.com`으로 6자리 코드)을 요구해 대표님 확인 후 진행 대기 중.
-
-### 주소를 Vercel로 옮길 때
-`index.html`·`sitemap.xml`·`robots.txt`의 `https://andrehomecare2031-sys.github.io/andre-home` 을
-`https://andrehomecare.vercel.app` 으로 바꾸면 됩니다(아래 명령 한 줄).
-
-```sh
-sed -i 's|https://andrehomecare2031-sys.github.io/andre-home|https://andrehomecare.vercel.app|g' index.html sitemap.xml robots.txt
-```
+- **공식 주소(최종)**: Vercel — https://andrehomecare.vercel.app ( `main` push 시 자동 배포, 1분 안에 반영)
+- **예비 주소**: GitHub Pages — https://andrehomecare2031-sys.github.io/andre-home/ (같은 파일, `main` 루트)
+- canonical·og:url·og:image(`index.html`), canonical(`privacy.html`), `sitemap.xml`, `robots.txt`, `404.html` 기본 주소는 모두 **Vercel 기준**입니다.
+- 두 주소의 내용이 같아도 검색엔진이 보는 기준 주소는 canonical이 가리키는 Vercel 하나입니다.
+  예비 주소까지 없애려면 GitHub 저장소 → Settings → Pages → Source를 `None`으로 바꿔 주세요.
+  (연결된 GitHub 권한에 Pages 관리 권한이 없어 코드·API로는 끌 수 없습니다.)
