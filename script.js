@@ -10,7 +10,7 @@
    -------------------------------------------------------------------------- */
 window.SITE_CONFIG = {
   // ① 카카오톡 채널 공개 URL (예: "https://pf.kakao.com/_xxxxxxxx")
-  kakaoUrl: "",
+  kakaoUrl: "https://pf.kakao.com/_PvHvX",
   // ② 상담 신청서 링크 (예: Google Forms 주소)
   formUrl: ""
 };

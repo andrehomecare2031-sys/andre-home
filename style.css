@@ -281,7 +281,8 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .ceo-badges strong { color: var(--ink); font-weight: 800; }
 .ceo-cta { margin-top: 22px; }
 .ceo-cta-note { font-size: 14.5px !important; color: var(--muted) !important; margin-bottom: 10px; }
-.ceo-cta .btn { width: 100%; }
+.ceo-cta-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.ceo-cta-actions .btn { flex: 1 1 100%; }
 
 /* ================= S2 강점 ================= */
 .strength-list { display: grid; gap: 14px; }
@@ -638,7 +639,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .loc-map iframe { height: 420px; }
   .ceo-card { grid-template-columns: 300px 1fr; gap: 40px; padding: 40px 44px; }
   .ceo-badges { grid-template-columns: repeat(3, 1fr); }
-  .ceo-cta .btn { width: auto; }
+  .ceo-cta-actions .btn { flex: 0 1 auto; }
   .cost-table { font-size: 16px; }
   .faq summary { font-size: 17.5px; }
   .example-box { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 0 30px; }
