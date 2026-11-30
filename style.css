@@ -257,7 +257,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .ceo-photo img {
   width: 100%; max-width: 320px; margin: 0 auto;
   border-radius: var(--radius); background: #F4F6F5;
-  aspect-ratio: 432 / 493; object-fit: cover; object-position: 50% 22%;
+  aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 50%;
 }
 .ceo-photo figcaption {
   margin-top: 10px; font-size: 13.5px; color: var(--muted); text-align: center;
@@ -638,7 +638,6 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .loc-grid { grid-template-columns: 1fr 1fr; align-items: start; gap: 32px; }
   .loc-map iframe { height: 420px; }
   .ceo-card { grid-template-columns: 300px 1fr; gap: 40px; padding: 40px 44px; }
-  .ceo-badges { grid-template-columns: repeat(3, 1fr); }
   .ceo-cta-actions .btn { flex: 0 1 auto; }
   .cost-table { font-size: 16px; }
   .faq summary { font-size: 17.5px; }
