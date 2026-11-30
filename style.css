@@ -73,6 +73,8 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 }
 .skip-link:focus { top: 0; color: #fff; }
 
+.nowrap { white-space: nowrap; }
+
 .wrap {
   width: 100%;
   max-width: var(--max);
@@ -122,6 +124,8 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 }
 .btn svg { width: 20px; height: 20px; fill: currentColor; flex: none; }
 .btn:active { transform: translateY(1px); }
+/* [hidden] 속성이 .btn 의 display 보다 우선하도록 (스크립트 미동작 시 죽은 버튼 노출 방지) */
+.btn[hidden] { display: none; }
 
 .btn-phone {
   background: var(--green-dark); color: #fff;
@@ -142,8 +146,8 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 
 .btn-kakaomap { background: #FEE500; color: #3B1E1E; }
 .btn-kakaomap:hover { background: #F5D900; color: #3B1E1E; }
-.btn-navermap { background: #03C75A; color: #fff; }
-.btn-navermap:hover { background: #02B152; color: #fff; }
+.btn-navermap { background: #03C75A; color: #06351A; }
+.btn-navermap:hover { background: #02B152; color: #06351A; }
 
 .btn-phone-light {
   background: var(--yellow); color: var(--green-deep);
@@ -320,7 +324,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   margin-top: 32px; background: #fff; color: var(--body);
   border-radius: var(--radius-lg); padding: 26px 22px; box-shadow: var(--shadow-md);
 }
-.tip-box h3 { font-size: 19px; font-weight: 900; margin-bottom: 14px; }
+.tip-box h3 { font-size: 19px; font-weight: 900; margin-bottom: 14px; color: var(--ink); }
 .tip-box .tip-sub { font-size: 14px; font-weight: 700; color: var(--muted); }
 .tip-list { display: grid; gap: 12px; }
 .tip-list li {
@@ -381,6 +385,9 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 }
 .table-hint {
   display: none; margin-top: 8px; font-size: 13px; color: var(--muted);
+}
+.cost-note {
+  margin-top: 10px; font-size: 13.5px; line-height: 1.7; color: var(--muted);
 }
 
 .example-box {
@@ -458,6 +465,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   font-size: 17px; font-weight: 800; color: var(--ink); line-height: 1.55;
 }
 .faq summary::-webkit-details-marker { display: none; }
+.faq summary h3 { font: inherit; color: inherit; margin: 0; }
 .faq summary::before {
   content: "Q"; flex: none;
   width: 26px; height: 26px; border-radius: 50%;
