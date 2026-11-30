@@ -245,6 +245,44 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 }
 .section-lead { margin-top: 12px; font-size: 16.5px; color: var(--muted); }
 
+/* ================= S1-2 대표 인사말 ================= */
+.section-ceo { padding-top: 0; }
+.ceo-card {
+  display: grid; gap: 22px;
+  background: #fff; border: 1px solid var(--line); border-radius: var(--radius-lg);
+  padding: 24px 22px; box-shadow: var(--shadow-md);
+  border-top: 5px solid var(--lime);
+}
+.ceo-photo { margin: 0; }
+.ceo-photo img {
+  width: 100%; max-width: 320px; margin: 0 auto;
+  border-radius: var(--radius); background: #F4F6F5;
+  aspect-ratio: 432 / 493; object-fit: cover; object-position: 50% 22%;
+}
+.ceo-photo figcaption {
+  margin-top: 10px; font-size: 13.5px; color: var(--muted); text-align: center;
+}
+.ceo-body .section-label { font-size: 14px; font-weight: 900; letter-spacing: .06em; color: var(--green-dark); margin-bottom: 8px; }
+.ceo-body h2 { font-size: clamp(22px, 5.2vw, 30px); font-weight: 900; letter-spacing: -0.035em; }
+.ceo-lead { margin-top: 14px; }
+.ceo-body p { font-size: 16.5px; color: var(--body); }
+.ceo-body p + p { margin-top: 10px; }
+.ceo-badges { display: grid; gap: 8px; margin-top: 20px; }
+.ceo-badges li {
+  display: flex; gap: 10px; align-items: flex-start;
+  background: var(--bg); border: 1px solid var(--line); border-radius: 12px;
+  padding: 11px 14px; font-size: 14.5px; line-height: 1.55; color: var(--body);
+}
+.ceo-badges li::before {
+  content: "\2713"; flex: none; width: 20px; height: 20px; border-radius: 50%;
+  background: var(--green-tint); color: var(--green-dark);
+  font-size: 12px; font-weight: 900; display: grid; place-items: center; margin-top: 2px;
+}
+.ceo-badges strong { color: var(--ink); font-weight: 800; }
+.ceo-cta { margin-top: 22px; }
+.ceo-cta-note { font-size: 14.5px !important; color: var(--muted) !important; margin-bottom: 10px; }
+.ceo-cta .btn { width: 100%; }
+
 /* ================= S2 강점 ================= */
 .strength-list { display: grid; gap: 14px; }
 .strength-card {
@@ -576,6 +614,8 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .trust-strip li:last-child { border-right: 0; }
   .strength-list { grid-template-columns: repeat(3, 1fr); }
   .service-grid { grid-template-columns: repeat(2, 1fr); }
+  .ceo-card { grid-template-columns: 210px 1fr; gap: 26px; padding: 28px; align-items: start; }
+  .ceo-badges { grid-template-columns: 1fr; }
   .loc-actions { grid-template-columns: repeat(3, 1fr); }
   .footer-top { grid-template-columns: auto 1fr; align-items: center; }
   .footer-links { justify-content: flex-end; }
@@ -596,6 +636,9 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .tip-list { grid-template-columns: repeat(2, 1fr); gap: 14px 24px; }
   .loc-grid { grid-template-columns: 1fr 1fr; align-items: start; gap: 32px; }
   .loc-map iframe { height: 420px; }
+  .ceo-card { grid-template-columns: 300px 1fr; gap: 40px; padding: 40px 44px; }
+  .ceo-badges { grid-template-columns: repeat(3, 1fr); }
+  .ceo-cta .btn { width: auto; }
   .cost-table { font-size: 16px; }
   .faq summary { font-size: 17.5px; }
   .example-box { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 0 30px; }
