@@ -269,14 +269,15 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .ceo-body p + p { margin-top: 10px; }
 .ceo-badges { display: grid; gap: 8px; margin-top: 20px; }
 .ceo-badges li {
-  display: flex; gap: 10px; align-items: flex-start;
+  position: relative;
   background: var(--bg); border: 1px solid var(--line); border-radius: 12px;
-  padding: 11px 14px; font-size: 14.5px; line-height: 1.55; color: var(--body);
+  padding: 11px 14px 11px 42px; font-size: 14.5px; line-height: 1.55; color: var(--body);
 }
 .ceo-badges li::before {
-  content: "\2713"; flex: none; width: 20px; height: 20px; border-radius: 50%;
+  content: "\2713"; position: absolute; left: 14px; top: 12px;
+  width: 20px; height: 20px; border-radius: 50%;
   background: var(--green-tint); color: var(--green-dark);
-  font-size: 12px; font-weight: 900; display: grid; place-items: center; margin-top: 2px;
+  font-size: 12px; font-weight: 900; display: grid; place-items: center;
 }
 .ceo-badges strong { color: var(--ink); font-weight: 800; }
 .ceo-cta { margin-top: 22px; }
